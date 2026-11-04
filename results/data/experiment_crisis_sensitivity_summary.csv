@@ -1,0 +1,13 @@
+mode,threshold,initial,exponent,max_censored_fraction
+aligned,1e-07,broader,0.5227542069168514,0.0
+aligned,1e-07,submission,0.5172185456557831,0.0
+aligned,1e-06,broader,0.5182218661579099,0.0
+aligned,1e-06,submission,0.5200071562694043,0.0
+aligned,1e-05,broader,0.5171847583249085,0.0
+aligned,1e-05,submission,0.5110074268296252,0.0
+fixed_zero,1e-07,broader,0.5205633444063718,0.0
+fixed_zero,1e-07,submission,0.5158829537541715,0.0
+fixed_zero,1e-06,broader,0.5188367435066616,0.0
+fixed_zero,1e-06,submission,0.5154323292728332,0.0
+fixed_zero,1e-05,broader,0.5128153542132688,0.0
+fixed_zero,1e-05,submission,0.509576415605293,0.0

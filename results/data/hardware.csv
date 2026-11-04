@@ -1,0 +1,12 @@
+Hardware / calculation,Value
+System,Linux
+Architecture,aarch64
+Computer,GX10
+CPU,aarch64
+Physical cores,20
+Logical CPUs,20
+System RAM (GiB),119.69
+Detected GPU / driver,"NVIDIA GB10, 580.142"
+Calculation device,cpu
+Numerical precision,float64 map / float32 neural network
+PyTorch CPU threads,2

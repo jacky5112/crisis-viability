@@ -1,0 +1,4 @@
+method,seed,physical_C,train_transitions,action_space,authority_ratio
+SAC,11,0.15,300000,"physical [-0.15,+0.15]",35.94169268622483
+SAC,23,0.15,300000,"physical [-0.15,+0.15]",35.94169268622483
+SAC,37,0.15,300000,"physical [-0.15,+0.15]",35.94169268622483

@@ -1,0 +1,7 @@
+q,authority,depth,components_at_depth,components_at_next_depth,population_at_depth,population_at_next_depth,max_endpoint_shift,numerically_unchanged,interpretation
+0.85,signed,18,1,1,0.915450933516099,0.915450933516099,0.0,True,floating-point set-iteration consistency; not an exact invariance proof
+0.85,nonpositive,18,8,8,0.8609524394514843,0.8609524394514843,0.0,True,floating-point set-iteration consistency; not an exact invariance proof
+0.9,signed,18,1,1,0.9155075004336819,0.9155075004336819,0.0,True,floating-point set-iteration consistency; not an exact invariance proof
+0.9,nonpositive,18,8,8,0.874022439321703,0.874022439321703,0.0,True,floating-point set-iteration consistency; not an exact invariance proof
+0.95,signed,18,1,1,0.9155640600882278,0.9155640600882278,0.0,True,floating-point set-iteration consistency; not an exact invariance proof
+0.95,nonpositive,18,6,6,0.8889457898948864,0.8889457898948864,0.0,True,floating-point set-iteration consistency; not an exact invariance proof

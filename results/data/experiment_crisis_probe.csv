@@ -1,0 +1,4 @@
+iteration,state,initial_state,sample_seed,screened_trajectories,selection
+35,0.4760791166780147,0.6108590323953083,20261024,40000,first initial condition with escape on step 37 via D_r
+36,0.8336462215468645,0.6108590323953083,20261024,40000,first initial condition with escape on step 37 via D_r
+37,-0.009484373166744775,0.6108590323953083,20261024,40000,first initial condition with escape on step 37 via D_r

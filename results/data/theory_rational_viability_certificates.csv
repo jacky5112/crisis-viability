@@ -1,0 +1,5 @@
+q,q_exact,bidirectional_lower,negative_upper,gain_lower,witness_a,witness_b,rational_root_width,rigorous_checks_passed,exact_statement
+0.85,0.85,0.915450933515,0.887103533795,0.02834739972,0.445062667977,0.466970386541,3e-12,True,viability advantage >= gain_lower (exact rational inequality)
+0.9,0.90,0.9155075004325,0.89212941903,0.0233780814025,0.447085456986,0.464972467362,3e-12,True,viability advantage >= gain_lower (exact rational inequality)
+0.95,0.95,0.9155640600875,0.89867864995375,0.01688541013375,0.449717577743,0.46236520338,3e-12,True,viability advantage >= gain_lower (exact rational inequality)
+0.99,0.99,0.91560930258375,0.90741812362375,0.00819117896,0.453223305225,0.458879351926,3e-12,True,viability advantage >= gain_lower (exact rational inequality)

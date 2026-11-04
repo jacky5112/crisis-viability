@@ -1,0 +1,52 @@
+check,passed,scope,observed,required
+Seven reference offsets recomputed,True,numerical,,True
+Reference lifetime records include no right-censoring,True,numerical,,True
+Reference 95% nonparametric interval finite and ordered,True,numerical,,True
+All twelve seven-offset sensitivity conditions measured,True,numerical,,True
+Exact rational P4 slacks nonnegative at all three q,True,rational algebra,,True
+Sampled P4 support test shows no escaped trajectories,True,bounded-noise simulation,,True
+Nonpositive finite-depth reference computed for all primary authorities,True,finite-depth numerical kernel,,True
+All primary evaluations use shared N and horizon,True,numerical,,True
+Every surviving initial condition lies in K1,True,numerical,,True
+Control energy nonnegative and finite,True,numerical,,True
+Thirty tabular seeds completed,True,numerical,,True
+Sixty neural weights completed,True,numerical,,True
+Three reference physical-authority SAC seeds independently trained,True,numerical,,True
+Sixty structured searches selected independently,True,numerical,,True
+Nonprojected posttransient ensemble not collapsed to 12 states,True,numerical,,True
+Twenty q=0.95 neural seeds evaluated at four horizons,True,numerical,,True
+Transfer results cover five r values,True,numerical,,True
+Noise MC uses 100000 states per ratio,True,numerical,,True
+Robustness selection transparent,True,numerical,,True
+Twelve model-aware held-out evaluations completed,True,numerical,12,True
+Kernel-guided signed survivor masks equal sampled finite-depth membership masks,True,finite-sample numerical claim,"[{'q': 0.85, 'n_initial_in_kernel_failed': 0, 'n_survived_outside_kernel': 0}, {'q': 0.9, 'n_initial_in_kernel_failed': 0, 'n_survived_outside_kernel': 0}, {'q': 0.95, 'n_initial_in_kernel_failed': 0, 'n_survived_outside_kernel': 0}]",True
+Kernel-guided nonpositive survivor masks equal sampled finite-depth membership masks,True,finite-sample numerical claim,"[{'q': 0.85, 'n_initial_in_kernel_failed': 0, 'n_survived_outside_kernel': 0}, {'q': 0.9, 'n_initial_in_kernel_failed': 0, 'n_survived_outside_kernel': 0}, {'q': 0.95, 'n_initial_in_kernel_failed': 0, 'n_survived_outside_kernel': 0}]",True
+Branch-preserving nonpositive survivor masks equal sampled finite-depth membership masks,True,finite-sample numerical claim,"[{'q': 0.85, 'n_initial_in_kernel_failed': 0, 'n_survived_outside_kernel': 0}, {'q': 0.9, 'n_initial_in_kernel_failed': 0, 'n_survived_outside_kernel': 0}, {'q': 0.95, 'n_initial_in_kernel_failed': 0, 'n_survived_outside_kernel': 0}]",True
+No model-aware survivor starts outside its numerical finite-depth kernel,True,finite-sample numerical claim,0,True
+Model-aware action amplitudes obey the declared bounds,True,numerical,0.0,True
+Nonpositive model-aware controls never use positive actions,True,numerical,,True
+Six depth-18 to depth-19 numerical consistency checks computed,True,numerical,6,True
+Every declared dynamics work unit produced a summary,True,numerical,44/44,True
+Every dynamics policy retains its complete initial-state table,True,numerical,,True
+All twelve model-aware dynamics cases are present,True,numerical,12,True
+Full FTLE uses the complete fixed measurement window,True,numerical,,True
+Valid zero-derivative windows preserve negative infinity,True,numerical,,True
+No valid FTLE silently excludes an undefined derivative,True,numerical,,True
+Recurrence window supports periods up to 512,True,numerical,,True
+Every complete dynamics survivor has a complete recurrence assessment,True,numerical,,True
+Twelve boundary-authority policies evaluated,True,numerical,12,True
+Boundary probes do not enter primary reliability classification,True,numerical,,True
+KM censoring stops at each last observed validation,True,numerical,,True
+All 36 NES mean and paired-ratio standard errors are measured,True,numerical,,True
+Self-normalized noise baselines have ratio one and zero ratio SEM,True,numerical,,True
+Operator/invariance: rational_checked,True,finite-grid or exact-rational check,,True
+Operator/invariance: robust_checked,True,finite-grid or exact-rational check,,True
+Operator/invariance: precritical_passed,True,finite-grid or exact-rational check,,True
+Operator/invariance: h1_converged,True,finite-grid or exact-rational check,,True
+Operator/invariance: noise_converged,True,finite-grid or exact-rational check,,True
+Operator/invariance: spectrum_complete,True,finite-grid or exact-rational check,,True
+All matched lifetime comparisons present,True,numerical,,True
+Full illustrative orbit agrees with the selected event,True,numerical,,True
+All primary methods and seeds represented,True,numerical,,True
+All transfer coordinates and seeds represented,True,numerical,,True
+Sensitivity raw censor masks retained,True,numerical,,True

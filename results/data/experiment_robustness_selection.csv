@@ -1,0 +1,169 @@
+q,method,seed,primary_success,eligible_for_conditional_robustness
+0.85,Uncontrolled,-1,False,False
+0.85,Bang-bang geometry,-1,True,False
+0.85,Boundary projection,-1,True,False
+0.85,Nonpositive greedy,-1,False,False
+0.85,Robust bang-bang,-1,True,True
+0.85,SAC,11,False,False
+0.85,SAC,23,False,False
+0.85,SAC,37,False,False
+0.85,SAC,41,False,False
+0.85,SAC,47,True,True
+0.85,SAC,59,True,True
+0.85,SAC,67,False,False
+0.85,SAC,73,False,False
+0.85,SAC,79,True,True
+0.85,SAC,83,True,True
+0.85,PPO,11,False,False
+0.85,PPO,23,False,False
+0.85,PPO,37,False,False
+0.85,PPO,41,True,True
+0.85,PPO,47,False,False
+0.85,PPO,59,True,True
+0.85,PPO,67,False,False
+0.85,PPO,73,True,True
+0.85,PPO,79,True,True
+0.85,PPO,83,False,False
+0.85,Tabular Q-learning,11,False,False
+0.85,Tabular Q-learning,23,False,False
+0.85,Tabular Q-learning,37,False,False
+0.85,Tabular Q-learning,41,False,False
+0.85,Tabular Q-learning,47,False,False
+0.85,Tabular Q-learning,59,False,False
+0.85,Tabular Q-learning,67,False,False
+0.85,Tabular Q-learning,73,False,False
+0.85,Tabular Q-learning,79,False,False
+0.85,Tabular Q-learning,83,False,False
+0.85,Noiseless search,101,True,True
+0.85,Noiseless search,103,True,True
+0.85,Noiseless search,107,True,True
+0.85,Noiseless search,109,True,True
+0.85,Noiseless search,113,True,True
+0.85,Noiseless search,127,False,False
+0.85,Noiseless search,131,False,False
+0.85,Noiseless search,137,True,True
+0.85,Noiseless search,139,True,True
+0.85,Noiseless search,149,True,True
+0.85,Noise-aware search,101,True,True
+0.85,Noise-aware search,103,True,True
+0.85,Noise-aware search,107,True,True
+0.85,Noise-aware search,109,True,True
+0.85,Noise-aware search,113,True,True
+0.85,Noise-aware search,127,False,False
+0.85,Noise-aware search,131,False,False
+0.85,Noise-aware search,137,True,True
+0.85,Noise-aware search,139,True,True
+0.85,Noise-aware search,149,True,True
+0.9,Uncontrolled,-1,False,False
+0.9,Bang-bang geometry,-1,True,False
+0.9,Boundary projection,-1,True,False
+0.9,Nonpositive greedy,-1,False,False
+0.9,Robust bang-bang,-1,True,True
+0.9,SAC,11,True,True
+0.9,SAC,23,False,False
+0.9,SAC,37,True,True
+0.9,SAC,41,True,True
+0.9,SAC,47,False,False
+0.9,SAC,59,False,False
+0.9,SAC,67,True,True
+0.9,SAC,73,False,False
+0.9,SAC,79,True,True
+0.9,SAC,83,True,True
+0.9,PPO,11,True,True
+0.9,PPO,23,False,False
+0.9,PPO,37,False,False
+0.9,PPO,41,True,True
+0.9,PPO,47,False,False
+0.9,PPO,59,True,True
+0.9,PPO,67,True,True
+0.9,PPO,73,False,False
+0.9,PPO,79,True,True
+0.9,PPO,83,True,True
+0.9,Tabular Q-learning,11,False,False
+0.9,Tabular Q-learning,23,False,False
+0.9,Tabular Q-learning,37,False,False
+0.9,Tabular Q-learning,41,False,False
+0.9,Tabular Q-learning,47,False,False
+0.9,Tabular Q-learning,59,False,False
+0.9,Tabular Q-learning,67,False,False
+0.9,Tabular Q-learning,73,False,False
+0.9,Tabular Q-learning,79,False,False
+0.9,Tabular Q-learning,83,False,False
+0.9,Noiseless search,101,True,True
+0.9,Noiseless search,103,True,True
+0.9,Noiseless search,107,True,True
+0.9,Noiseless search,109,True,True
+0.9,Noiseless search,113,True,True
+0.9,Noiseless search,127,True,True
+0.9,Noiseless search,131,True,True
+0.9,Noiseless search,137,True,True
+0.9,Noiseless search,139,True,True
+0.9,Noiseless search,149,True,True
+0.9,Noise-aware search,101,True,True
+0.9,Noise-aware search,103,True,True
+0.9,Noise-aware search,107,True,True
+0.9,Noise-aware search,109,True,True
+0.9,Noise-aware search,113,True,True
+0.9,Noise-aware search,127,True,True
+0.9,Noise-aware search,131,True,True
+0.9,Noise-aware search,137,True,True
+0.9,Noise-aware search,139,True,True
+0.9,Noise-aware search,149,True,True
+0.9,CMA-ES,101,True,False
+0.9,CMA-ES,103,True,False
+0.9,CMA-ES,107,True,False
+0.95,Uncontrolled,-1,False,False
+0.95,Bang-bang geometry,-1,True,False
+0.95,Boundary projection,-1,True,False
+0.95,Nonpositive greedy,-1,False,False
+0.95,Robust bang-bang,-1,True,True
+0.95,SAC,11,False,False
+0.95,SAC,23,True,True
+0.95,SAC,37,True,True
+0.95,SAC,41,True,True
+0.95,SAC,47,True,True
+0.95,SAC,59,True,True
+0.95,SAC,67,True,True
+0.95,SAC,73,True,True
+0.95,SAC,79,True,True
+0.95,SAC,83,True,True
+0.95,PPO,11,True,True
+0.95,PPO,23,True,True
+0.95,PPO,37,True,True
+0.95,PPO,41,True,True
+0.95,PPO,47,False,False
+0.95,PPO,59,True,True
+0.95,PPO,67,True,True
+0.95,PPO,73,False,False
+0.95,PPO,79,False,False
+0.95,PPO,83,False,False
+0.95,Tabular Q-learning,11,False,False
+0.95,Tabular Q-learning,23,False,False
+0.95,Tabular Q-learning,37,False,False
+0.95,Tabular Q-learning,41,False,False
+0.95,Tabular Q-learning,47,False,False
+0.95,Tabular Q-learning,59,False,False
+0.95,Tabular Q-learning,67,False,False
+0.95,Tabular Q-learning,73,False,False
+0.95,Tabular Q-learning,79,False,False
+0.95,Tabular Q-learning,83,False,False
+0.95,Noiseless search,101,True,True
+0.95,Noiseless search,103,True,True
+0.95,Noiseless search,107,True,True
+0.95,Noiseless search,109,True,True
+0.95,Noiseless search,113,True,True
+0.95,Noiseless search,127,False,False
+0.95,Noiseless search,131,True,True
+0.95,Noiseless search,137,True,True
+0.95,Noiseless search,139,True,True
+0.95,Noiseless search,149,True,True
+0.95,Noise-aware search,101,True,True
+0.95,Noise-aware search,103,True,True
+0.95,Noise-aware search,107,True,True
+0.95,Noise-aware search,109,True,True
+0.95,Noise-aware search,113,True,True
+0.95,Noise-aware search,127,True,True
+0.95,Noise-aware search,131,True,True
+0.95,Noise-aware search,137,True,True
+0.95,Noise-aware search,139,True,True
+0.95,Noise-aware search,149,True,True

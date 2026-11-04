@@ -1,0 +1,13 @@
+Package,Version
+Python,3.10.20
+numpy,2.2.6
+pandas,2.3.3
+scipy,1.15.3
+torch,2.11.0+cu130
+stable-baselines3,2.8.0
+gymnasium,1.2.3
+cma,4.5.0
+sympy,1.14.0
+tqdm,4.67.3
+ipython,8.30.0
+psutil,7.0.0

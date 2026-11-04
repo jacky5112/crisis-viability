@@ -1,0 +1,5 @@
+Authority q = C/Delta,Feedback construction or diagnostic,Interpretation
+q >= 1.2783,Constant negative bias for channel closure,State-independent channel suppression can suffice.
+1 <= q < 1.2783,Nonpositive state-dependent feedback,"The constant-bias threshold is not met, but one-sided state feedback can close the complete channel."
+0.82161 <= q < 1,Signed state-dependent rescue and prevention,"The full signed first-step interval can remain invariant, whereas the complete nonpositive interval has a strictly smaller viable measure."
+q < 0.82161,Predecessor iteration and invariant-subset tests,Full-interval sufficiency is absent. Smaller invariant subsets require a separate invariance argument.
