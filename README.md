@@ -54,4 +54,5 @@ Finite-depth viability computations, exact interval inequalities, finite-horizon
 - Source code and repository documentation: **MIT License**, see [`LICENSE`](LICENSE).
 - Author-generated numerical data, tables, and figures in `results/`: **Creative Commons CC0 1.0 Universal**, see [`DATA_LICENSE.md`](DATA_LICENSE.md).
 
-If using this repository in scientific work, please cite the associated manuscript and, after public archiving, the specific Zenodo release DOI. A repository release DOI will be added after archiving. The journal article itself is not relicensed by these repository licenses.
+- **Article DOI:** https://doi.org/10.1088/1402-4896/aec78f
+- **Software DOI:** https://doi.org/10.5281/zenodo.23951516
